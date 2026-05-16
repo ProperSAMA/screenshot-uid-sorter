@@ -1,0 +1,13 @@
+.paddleocr-venv/
+__pycache__/
+*.pyc
+*.pyo
+*.csv
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+未识别/
+logs/
+output/
